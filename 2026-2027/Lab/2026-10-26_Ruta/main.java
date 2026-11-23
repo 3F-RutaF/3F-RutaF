@@ -61,6 +61,10 @@ class Podcast extends TracciaAudio {
             if(volume<10){
                 volume++;
             }
+            if(volume==10){
+                System.out.println("Volume al massimo");
+            }
+
             return volume;
         }
 
@@ -68,8 +72,13 @@ class Podcast extends TracciaAudio {
             if(volume>0){
                 volume--;
             }
+             if(volume==0){
+                System.out.println("Volume al minimo");
+            }
+            
             return volume;
-        }
+        }        
+
 
         void Riproduci(TracciaAudio traccia){
             System.out.println("Riproduzione: " + traccia.show() + " | Volume: " + volume);
