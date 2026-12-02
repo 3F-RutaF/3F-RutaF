@@ -1,4 +1,3 @@
-
 public class Macchinetta {
     private GestoreContanti gestoreContanti;
     private GestoreChiavetta gestoreChiavetta;
@@ -12,14 +11,9 @@ public class Macchinetta {
 
     public void stampaProdotti() {
         for (int i = 0; i < slots.length; i++) {
-            Object p = slots[i].getProdotto();
+            Prodotto p = (Prodotto) slots[i].getProdotto();
 
-            System.out.println(
-                i + " - " + p.getNome()
-                + " | Prezzo: " + p.getPrezzo()
-                + " euro | Quantita: "
-                + slots[i].getQuantita()
-            );
+            System.out.println(i + " - " + p.getNome() + " | Prezzo: " + p.getPrezzo() + " euro | Quantità: " + slots[i].getQuantita());
         }
     }
 
