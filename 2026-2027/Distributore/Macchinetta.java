@@ -46,4 +46,13 @@ public class Macchinetta {
         System.out.println("Erogazione: " + prodotto.getNome());
         System.out.println("Resto: " + resto + " euro");
     }
+
+    void inserisciDenaro(float denaro) {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }
+
+    void acquistaProdotto(int indice) {
+        throw new UnsupportedOperationException("Not supported yet.");
+    }
 }
+    
