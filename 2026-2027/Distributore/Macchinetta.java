@@ -10,27 +10,9 @@ public class Macchinetta {
         this.gestoreChiavetta = new GestoreChiavetta();
     }
 
-public class Prodotto { 
-    private String nome;
-    private float prezzo;
-
-    public Prodotto(String nome, float prezzo) {
-        this.nome = nome;
-        this.prezzo = prezzo;
-    }
-
-    public String getNome() {
-        return nome;
-    }
-
-    public float getPrezzo() {
-        return prezzo;
-    }
-}
-
     public void stampaProdotti() {
         for (int i = 0; i < slots.length; i++) {
-            Prodotto p = slots[i].getProdotto();
+            Object p = slots[i].getProdotto();
 
             System.out.println(
                 i + " - " + p.getNome()
@@ -48,7 +30,7 @@ public class Prodotto {
         }
 
         Slot slot = slots[indice];
-        Prodotto prodotto = slot.getProdotto();
+        Prodotto prodotto = (Prodotto) slot.getProdotto();
 
         if (slot.getQuantita() <= 0) {
             System.out.println("Prodotto esaurito!");
